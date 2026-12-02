@@ -433,3 +433,7 @@ package-lock.json
 !src/**/tags
 !src/**/lib
 /index.scip
+
+# Nix flake build outputs
+result
+.direnv/
