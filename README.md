@@ -377,3 +377,5 @@ npx @sourcegraph/scip-python index
 ## License
 
 This project is licensed under the [Apache License, Version 2.0](./LICENSE).
+
+Vendored third-party components in this repository remain under their own licences, as noted in their respective directories.
