@@ -1,3 +1,8 @@
+---
+origin_lane: qompassai
+content_label: sfw
+---
+
 # 2026-10-11 — Overnight campaign pass: unit suite verified green, frontend type-check clean, SCIP indexed
 
 Facts established during the overnight completion pass (verified on primo):
